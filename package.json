@@ -1,0 +1,14 @@
+{
+  "name": "brotherhood-fallback",
+  "version": "3.0.0",
+  "description": "Brotherhood Fallback System - OpenRouter AI backup (DeepSeek, Qwen, Llama)",
+  "main": "fallback.js",
+  "type": "module",
+  "scripts": {
+    "start": "node fallback.js",
+    "dev": "node --watch fallback.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  }
+}
